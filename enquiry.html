@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TM's Fast Food | Place an Order</title>
+</head>
+<body>
+
+    <!-- Header and Navigation Menu -->
+    <header>
+        <h1>TM's Fast Food</h1>
+        <p>Skip the long queues by ordering online!</p>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="about.html">About Us</a> | 
+            <a href="products.html">Our Menu</a> |             <a href="enquiry.html">Place an Order</a> | 
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <section>
+            <h2>Collection Order Form</h2>
+            <p>Please fill out the form below to place your order. Once submitted, our kitchen will begin preparing your fresh meal, and it will be ready for cash collection within 15-20 minutes.</p>
+            
+            <!-- Student Note: Standard HTML Form elemet -->
+            <form action="#" method="POST">
+                
+                <!-- Customer Details -->
+                <h3>1. Personal Details</h3>
+                <p>
+                    <label>Full Name: </label>
+                    <input type="text" name="customer_name" required placeholder="Enter your full name">
+                </p>
+                <p>
+                    <label>WhatsApp / Phone Number: </label>
+                    <input type="tel" name="customer_phone" required placeholder=e.g. 071 234 5678">
+                </p>
+
+                <!-- Meal Selection -->
+                <h3>2. Select Your Meal</h3>
+                <p>
+                    <label>Choose Main Item: </label>
+                    <select name="main_meal">
+                        <option value="classic-quarter">The Classic Quarter Kota - R35.00</option>
+                        <option value="deluxe-special">The TM Deluxe Special Kota - R45.00</option>
+                        <option value="beef-burger">Standard Bef Burger & Chips - R45.00</option>
+                        <option value="chicken-burger">Cheesy Chicken Burger - R50.00</option>
+                        <option value="russian-combo">Large Russian & Chips Combo - R40.00</option>
+                    </select>
+                </p>
+                
+                <!-- Special Instructions Box -->
+                <p>
+                    <label>Special Requests / Extra Fillings:</label><br>
+                    <textarea name="extra_notes" rows="4" cols="40 placeholder="e.g. No onions, add extra cheese, extra sauce..."></textarea>
+                </p>
+
+                <!-- Submit Button -->
+                <p>
+                    <button type="submit">Submit Order Request</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer Page Ending -->
+    <footer>
+        <p>&copy; 2026 TM's Fast Food. All Rights Reserved. | WEDE5020 assignment project</p>
+    </footer>
+
+</body>
+</html>
