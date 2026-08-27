@@ -1,8 +1,8 @@
 # WEDE5020 POE Website Project: TM's Fast Food
 
 ## Student Information
-* **Student Name:** [Your Name Here]
-* **Student Number:** [Your Student Number Here]
+* **Student Name:** [Nation]
+* **Student Number:** [ST10526952@rcconnect.edu.za]
 * **Module Code:** WEDE5020
 
 ## Project Overview
