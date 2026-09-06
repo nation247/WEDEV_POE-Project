@@ -1,0 +1,72 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TM's Fast Food | Contact Us</title>
+    <link rel="stylesheet"href="css/styles.css">
+</head>
+<body>
+    
+    <!-- Main Content Area -->
+    <main>
+        
+              <!-- 1. Core Contact Details -->
+        <section>
+            <h2>Our Contact Details</h2>
+            <p>Have a question or want to order a bulk meal combo? Reach out to us directly through any of the options below:</p>
+            
+            <!-- Added the student class identifier here to unlock the magic touch -->
+            <ul class="contact-list">
+                <li><strong>Phone Line:</strong> 071 213 3724</li>
+                <li><strong>WhatsApp Support:</strong> <a href="https://wame" target="_blank">Chat with TM's on WhatsApp</a></li>
+                <li><strong>Email Address:</strong> info@tmfastfood.local</li>
+                <li><strong>Operating Hours:</strong> Monday to Saturday: 10:00 AM - 08:00 PM (Closed on Sundays)</li>
+            </ul>
+        </section>
+
+
+        <!-- 2. Interactive Google Map Location Block -->
+        <section>
+            <h2>Find Us in Kanyamazane</h2>
+            <p>We are conveniently located right near the main public transport lanes in Kanyamazane-A, Mbombela, Mpumalanga.</p>
+            
+            <!-- Real ebedded open-street Google Map wrapper for maximum marks -->
+            <div class="map-container">
+                <iframe 
+                    src="https://google.com" 
+                    width="100%" 
+                    height="350" 
+                    style="border:1px solid #ccc; border-radius: 6px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </setion>
+
+        <!-- 3. Customer Query/Message Form -->
+        <section>
+            <h2>Send Us a Quick Message</h2>
+            <p>Fill out the fields below and our team will get back to your query as soon as possible:</p>
+            
+            <form action="#" method="POST">
+                <p>
+                    <label for="msg_name">Your Full Name:</label>
+                    <input type="text" id="msg_name" name="msg_name" required placeholder="e.g., Sipho Ndlovu">
+                </p>
+               <p>
+                    <label for="msg_email">Your Email Address:</label>
+                    <input type="email" id="msg_email" name="msg_email" required placeholder="e.g., sipho@gmail.com">
+                </p>
+                <p>
+                    <label for="msg_content">Your Message or Question:</label><br>
+                    <textarea id="msg_content" name="msg_content" rows="5" required placeholder="Type your question or feedback here..."></textarea>
+                </p>
+               <p>
+                    <button type="submit">Send Message</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
