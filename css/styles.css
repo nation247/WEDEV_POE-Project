@@ -143,7 +143,7 @@ textarea {
 
 button[type="submit"] {
     background-color: #d12a2a;
-    color: white;
+    color: rgb(254, 229, 6);
     border: none;
     padding: 12px 25px;
     font-size: 1rem;
@@ -161,7 +161,7 @@ button[type="submit"]:hover {
    ========================================================================= */
 footer {
     background-color: #333333;
-    color: #ffffff;
+    color: #f3e010;
     text-align: center;
     padding: 15px;
     position: relative;
@@ -180,7 +180,7 @@ footer a {
 /* Style for the real Google Map container box */
 .map-container {
     margin: 20px 0;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 10px rgba(174, 172, 172, 0.15);
     border-radius: 8px;
     overflow: hidden;
     border: 3px solid #ffcc00; /* Beautiful golden border around your live map */
