@@ -201,7 +201,7 @@ footer a {
     font-size: 1.05rem;
 }
 
-/* Make your clickable links inside the contact list stand out beautifully */
+/* clickable links inside the contact list stand out beautifully */
 .contact-list a {
     color: #d12a2a;
     text-ecoration: underline;
