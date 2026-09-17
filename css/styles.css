@@ -98,11 +98,11 @@ li strong {
     padding: 60px 20px;
     text-align: center;
     border-radius: 6px;
-    olor: #ffffff; /* Forces text inside to be crisp white so it reads over the picture */
+    color: #ffffff; /* text inside to be crisp white so it reads over the picture */
     margin-bottom: 30px;
 }
 
-/* Forces the h2 headline text inside the background box to be bright yellow */
+/* For the h2 headline  */
 .hero-background-box h2 {
     color: #f0efea !important;
     border-bottom: none;
@@ -138,7 +138,7 @@ textarea {
     padding: 10px;
     border: 1px solid #cccccc;
     border-radius: 4px;
-    box-sizing: border-box; /* Makes sure input handles container walls properly */
+    box-sizing: border-box; /* for input handling container walls properly */
 }
 
 button[type="submit"] {
@@ -160,7 +160,7 @@ button[type="submit"]:hover {
    FOOTER SECTION ARCHITECTURE
    ========================================================================= */
 footer {
-    background-color: #333333;
+    background-color: #e32323;
     color: #f3e010;
     text-align: center;
     padding: 15px;
@@ -183,7 +183,7 @@ footer a {
     box-shadow: 0 4px 10px rgba(174, 172, 172, 0.15);
     border-radius: 8px;
     overflow: hidden;
-    border: 3px solid #ffcc00; /* Beautiful golden border around your live map */
+    border: 3px solid #ffcc00; /*  golden border around your live map */
 }
 
 /* Bullet list style specifically for your contact nfo */
@@ -193,7 +193,7 @@ footer a {
 }
 
 .contact-list li {
-    background-color: #424141; /* Light warm red tint background */
+    background-color: #373535; /* Light warm red tint background */
     padding: 12px 15px;
     border-left: 5px solid #d12a2a; /* Thick corporate red border on the left side */
     border-radius: 4px;
@@ -201,9 +201,9 @@ footer a {
     font-size: 1.05rem;
 }
 
-/* clickable links inside the contact list stand out beautifully */
+
 .contact-list a {
-    color: #d12a2a;
+    color: #dabc11;
     text-ecoration: underline;
     font-weight: bold;
 }

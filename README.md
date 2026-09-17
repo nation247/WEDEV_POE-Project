@@ -58,3 +58,5 @@ Tracking changes, fixes, and improvements to the website:
 1. web development POE practice coding
 2. Assistance with structural semantic HTML scaffolding and IIE reference adjustments was refined utilizing OpenAI's google.ai model.
 3. OpenAI, 2026. google.ai: Large language model assistive web development agent for code generation and project structuring. [online] Available at: google.ai [Accessed 8 September 2026].
+## picture reference
+1. 
