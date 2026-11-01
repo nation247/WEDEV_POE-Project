@@ -59,4 +59,7 @@ Tracking changes, fixes, and improvements to the website:
 2. Assistance with structural semantic HTML scaffolding and IIE reference adjustments was refined utilizing OpenAI's google.ai model.
 3. OpenAI, 2026. google.ai: Large language model assistive web development agent for code generation and project structuring. [online] Available at: google.ai [Accessed 8 September 2026].
 ## picture reference
-1. 
+1. google chrome
+## Changelog
+* **Version 1.0.0 (August 2026):** Initial repository setup. Completed full 5-page semantic HTML template layout alongside required structural anchor paths and corporate red-and-gold styling sheets.
+* **Version 2.0.0 (October 2026):** Implemented Part 3 requirements. Integrated native client-side JavaScript for dynamic menu filtering and custom click-and-collect form validation. Configured on-page SEO header tags, meta descriptions, structural robots.txt file, and sitemap XML registries.

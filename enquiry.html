@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TM's Fast Food | Place an Order</title>
-    <link rel="stylesheet"href="css/styles.css">
+    <meta name="description" content="Skip the long queues at TM's Fast Food! Place your click-and-collect food order online and pick up your hot fresh meal at our Kanyamazane store.">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
@@ -15,9 +16,10 @@
         <nav>
             <a href="index.html">Home</a> | 
             <a href="about.html">About Us</a> | 
-            <a href="products.html">Our Menu</a> |              
-            <a href="contact.html">Contact Us</a> |
+            <a href="products.html">Our Menu</a> | 
             <a href="enquiry.html">Place an Order</a> | 
+            <a href="contact.html">Contact Us</a>
+        </nav>
     </header>
 
     <!-- Main Content Area -->
@@ -26,28 +28,27 @@
             <h2>Collection Order Form</h2>
             <p>Please fill out the form below to place your order. Once submitted, our kitchen will begin preparing your fresh meal, and it will be ready for cash collection within 15-20 minutes.</p>
             
-
-            <form action="#" method="POST">
+            <form id="order-form">
                 
                 <!-- Customer Details -->
                 <h3>1. Personal Details</h3>
                 <p>
-                    <label>Full Name: </label>
-                    <input type="text" name="customer_name" required placeholder="Enter your full name">
+                    <label for="customer_name">Full Name: </label>
+                    <input type="text" id="customer_name" name="customer_name" required placeholder="Enter your full name">
                 </p>
                 <p>
-                    <label>WhatsApp / Phone Number: </label>
-                    <input type="tel" name="customer_phone" required placeholder=e.g. 071 234 5678">
+                    <label for="customer_phone">WhatsApp / Phone Number: </label>
+                    <input type="tel" id="customer_phone" name="customer_phone" required placeholder="e.g. 071 234 5678">
                 </p>
 
                 <!-- Meal Selection -->
                 <h3>2. Select Your Meal</h3>
                 <p>
-                    <label>Choose Main Item: </label>
-                    <select name="main_meal">
+                    <label for="main_meal">Choose Main Item: </label>
+                    <select id="main_meal" name="main_meal">
                         <option value="classic-quarter">The Classic Quarter Kota - R35.00</option>
                         <option value="deluxe-special">The TM Deluxe Special Kota - R45.00</option>
-                        <option value="beef-burger">Standard Bef Burger & Chips - R45.00</option>
+                        <option value="beef-burger">Standard Beef Burger & Chips - R45.00</option>
                         <option value="chicken-burger">Cheesy Chicken Burger - R50.00</option>
                         <option value="russian-combo">Large Russian & Chips Combo - R40.00</option>
                         <option value="Umililo">Igwinya - R5.00</option>
@@ -57,15 +58,14 @@
                         <option value="Mlilo Burger">Igwinya x fries x Burger - R23.00</option>
                         <option value="Mllo Tower">Igwinya x fries x Burger x cheese - R25.00</option>
                         <option value="Mlilo Tower and Waterfalls">Igwinya x fries x Burger x cheese x drink - R35.00</option>
-
-
+                        
                     </select>
                 </p>
                 
                 <!-- Special Instructions Box -->
                 <p>
-                    <label>Special Requests / Extra Fillings:</label><br>
-                    <textarea name="extra_notes" rows="4" cols="40 placeholder="e.g. No onions, add extra cheese, extra sauce..."></textarea>
+                    <label for="extra_notes">Special Requests / Extra Fillings:</label><br>
+                    <textarea id="extra_notes" name="extra_notes" rows="4" cols="40" placeholder="e.g. No onions, add extra cheese, extra sauce..."></textarea>
                 </p>
 
                 <!-- Submit Button -->
@@ -74,13 +74,18 @@
                 </p>
 
             </form>
+
+            <!-- Real-time response box handled by script.js -->
+            <div id="form-response" style="display: none;"></div>
         </section>
     </main>
 
     <!-- Footer Page Ending -->
     <footer>
-        <p>&copy; 2026 TM's Fast Food. All Rights Reserved. | WEDE5020 assignment (Nation Mancoba Mdlovu)</p>
+        <p>&copy; 2026 TM's Fast Food. All Rights Reserved. | WEDE5020 assignment project</p>
     </footer>
 
+    <!-- Native JavaScript Link -->
+    <script src="js/script.js"></script>
 </body>
 </html>
